@@ -1,0 +1,220 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f4f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    padding: 30px 20px;
+    background: linear-gradient(to right, #4b79a1, #283e51);
+    color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    cursor: progress-
+}
+header :hover{
+    color: brown;
+    background-color: rgb(172, 244, 244);
+    cursor: pointer;
+    border-radius: 66px;
+}
+
+header img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 3px solid white;
+    transition: transform 0.3s ease;
+}
+
+header img:hover {
+    transform: scale(1.1);
+    color: black;
+    border: #333;
+}
+
+header h1 {
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 1.1rem;
+}
+header:hover{
+    color: rgb(5, 188, 239);
+    transform: scale(1);
+    transition: 1.9s;
+    text-decoration-color: dodgerblue;
+
+}
+p{
+    text-align: center;
+}
+p :hover{
+    color: rgb(219, 76, 15);
+}
+
+section {
+    margin-top: 20px;
+    background: white;
+    padding: 20px;
+    border-radius: 45px;
+    box-shadow: 0 3px 6px rgba(23, 2, 2, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 44px , 88px , 99px;
+
+}
+
+section:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(252, 108, 5, 0.749);
+    
+}
+
+h2 {
+    margin-bottom: 15px;
+    color: #fd5907;
+    text-align: center;
+    background-color: #0d0a0a;
+
+}
+h2:hover{
+    transform: scale(1.1);
+    transition: 2.3s;
+    /* outline-color: brown; */
+    color: brown;
+    cursor: all-scroll;
+    /* cursor: grab; */
+    background-color: aqua;
+    border-radius: 88px;
+
+}
+.skills,
+.education,
+.projects,
+.social {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skills div,
+.education div,
+.projects .card,
+.social a {
+    flex: 200px;
+}
+
+.skills div,
+.education div,
+.projects .card {
+    background: #5a87d4;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skills div:hover,
+.education div:hover,
+.projects .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(209, 10, 10, 0.15);
+    color: lightcoral;
+    background-color: #333;
+}
+
+.projects .card {
+    cursor: pointer;
+}
+
+.social a {
+    display: inline-block;
+    padding: 10px;
+    background: #4b79a1;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    text-align: center;
+    /* transition: background 0.3s ease, transform 0.3s ease; */
+}
+
+.social a:hover {
+    background: #283e51;
+    transform: scale(1.05);
+    color: goldenrod;
+    background-color: black;
+    /* transition: background 0.3s ease, transform 0.3s ease; */
+}
+.map-container {
+    margin-top: 20px;
+    width: 100%;
+    height: 400px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.num , .email , .adress{
+    color: #da8926;
+    /* background-color: darkgray;
+    border-color: darkgrey; */
+    border-style: dashed;
+    border: #5a87d4;
+    border-radius: 46px;
+}
+.num , .email , .adress , p :hover{
+    /* -o-transition-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1); */
+    transform: scale(1);
+    transition: 2.3s;
+    /* color: aquamarine; */
+    /* background-color: crimson; */
+
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    border: solid;
+    /* border-color: red; */
+    box-shadow: red ;
+
+}
+.map-container:hover{
+    border-radius: 40px;
+    background-color: rgb(2, 9, 9);
+
+
+}
+@media (max-width:666px) {
+
+    .skills,
+    .education,
+    .projects,
+    .social {
+        flex-direction: column;
+    }
+
+    header img {
+        width: 100px;
+        height: 100px;
+    }
+}
+/* z index{
+
+} */
